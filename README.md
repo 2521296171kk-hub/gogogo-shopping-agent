@@ -2,11 +2,10 @@
 
 Kotlin 原生 Android 客户端与 FastAPI 后端，通过 SSE 展示流式对话，支持商品推荐、对比、追问、收藏、购物车和语音输入。
 
-![首页截图](docs/screenshots/homepage.png)
 
 ## 主要功能
 
-- RAG 商品检索：中文向量召回、SKU 规格摘要与 Reranker 精排；另含 BM25 词法模块和评测工具。
+- RAG 商品检索：中文向量召回、SKU 规格摘要与 Reranker 精排；
 - 对话交互：流式回复、商品卡片、交互式追问、多轮上下文。
 - Android 购物流程：商品详情、规格选择、收藏、购物车和模拟下单。
 - 语音识别：sherpa-onnx / SenseVoice 离线模型在服务端识别录音。
@@ -75,19 +74,5 @@ APK 产物位于 `client/android/app/build/outputs/apk/debug/app-debug.apk`。
 
 实际服务地址会编译进 APK；移出公开源码不能隐藏已分发 APK 中的地址。本仓库不附带现有 APK、生产地址或签名密钥。
 
-## 测试
 
-```bash
-python -m unittest discover -s tests -v
-```
 
-发布检查中，词法召回、索引构建、检索评分和评测边界的 86 项独立测试通过。
-`test_hybrid_integration.py` 的 14 个测试存在失败与错误；对原项目和发布副本分别运行得到相同结果，当前不能据此宣称 BM25 检索链路已经完成集成验证。
-部分 SKU 回归测试依赖原始商品数据及固定基线；未准备数据时不能据此宣称完整测试集通过。
-
-## 发布范围与来源
-
-本项目基于 [pingfangww/qiuqiu-rag-shopping-agent](https://github.com/pingfangww/qiuqiu-rag-shopping-agent) 二次开发，保留原有代码中的版权声明。
-本地原始副本未附带根目录 LICENSE；公开再分发前，请核实上游授权和数据授权。本发布副本不擅自给上游代码添加新的许可证。
-
-发布副本已排除真实 `.env`、本机配置、模型、数据库、安装包、数据压缩包、历史运行记录和机器路径。公开源码中的云服务地址已改为配置项。
