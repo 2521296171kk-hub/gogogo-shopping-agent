@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">狗购go</string>
+    <string name="assistant_title">智能导购助手 狗购go</string>
+    <string name="assistant_thinking">狗购go正在思考</string>
+    <string name="splash_greeting">你好，我是狗购go！</string>
+    <string name="welcome_message">你好！我是智能导购助手狗购go 购物找狗购go</string>
+</resources>

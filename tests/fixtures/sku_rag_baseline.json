@@ -1,0 +1,461 @@
+{
+  "schema_version": 1,
+  "canonical_json": "json.dumps(value, sort_keys=True, separators=(',', ':'), ensure_ascii=False).encode('utf-8')",
+  "legacy_clean": {
+    "p_beauty_001": {
+      "products_sha256": "82e6d8d77fe9ac886e58cf0c3f9cfd98785bd0a1b2a20e04f84d1e8da414eb5a",
+      "chunks_sha256": "22fa56b48873c6b900da2a46a9571462d86d34f6db2457a368a1aadb811f365c"
+    },
+    "p_beauty_002": {
+      "products_sha256": "0fe0cd72a90d40f71e5d65f5b242520eac77be4d9c025b24cdb57cdff0cd4b9c",
+      "chunks_sha256": "fe04ff096c589d20888c26b94f5e47621ea22538b6fcc9cb31da7e382219265f"
+    },
+    "p_beauty_003": {
+      "products_sha256": "72016db6e3f884993cc598d41b8118b1ed2afcf825bbe1bfc0afdbcd40a789b1",
+      "chunks_sha256": "85eb338e2825dc9b72d42e410bb38bbf79e5a37be1c24b3cd40c51bc38224fba"
+    },
+    "p_beauty_004": {
+      "products_sha256": "dc0216d1ec1108f282f7c44e8532440efefae831f4a1b422814b19ae74d37fd0",
+      "chunks_sha256": "2b751bef886ee6fafa4e8897302219057b8dc74c9b699765da9ce36d83a14aab"
+    },
+    "p_beauty_005": {
+      "products_sha256": "48cb867729506130ba3a448fb5205ff4a88a24a228f6518859039f409225f739",
+      "chunks_sha256": "97242d703b2d98cb0a4c6cb0cd1bde917ec4428918651d236b44478616e7191e"
+    },
+    "p_beauty_006": {
+      "products_sha256": "cd7765152e9c660c97ce8488847fc44dd83b2918120b6bc6b43783bd1a9307d5",
+      "chunks_sha256": "89bd21b99ba4e007271c6547d4c26cab757f4138ff63c53f912ab741708246fb"
+    },
+    "p_beauty_007": {
+      "products_sha256": "b323ffe760fbd18530bd109c3743910ad38a17a385061672223c1b3311743894",
+      "chunks_sha256": "da5125c7a019b75a7274d488884d4d7171fa074b5b4507d2d5f4e5ce4835eeef"
+    },
+    "p_beauty_008": {
+      "products_sha256": "c390ae91481ba8ffa999dd82374b06643d3fe1c074be5c2c0e49958611a03bc4",
+      "chunks_sha256": "2ccb8ab90286c54b12c8ba85df6559a4350e7fb2561aa0d7e091bb4db821d018"
+    },
+    "p_beauty_009": {
+      "products_sha256": "21e78362983749f754cfea1ed77bb23bb82fe47ec907523b6c28ef8cfad22bd9",
+      "chunks_sha256": "41801fefb3d5a4b6e406822c83f5c2b41d20231ff7d3b465a6ae15a7f2013d93"
+    },
+    "p_beauty_010": {
+      "products_sha256": "d726321066e12cec4799a6dfe0f3e54e6cf5e3b836b54a7c7e40921c9bbebf93",
+      "chunks_sha256": "3f51664eddf84f0141b12468c115d95b718f85e9e7e0e938aed9d85179ab528d"
+    },
+    "p_beauty_011": {
+      "products_sha256": "2cc4710780df4fa7f443355345e1616a0d3ab1d4b2e68879bf2d1c39cb6cadaa",
+      "chunks_sha256": "e770e94179a0b229806c2cdbbd903fca5f6930fd9d3cfb07a30b7519f2335773"
+    },
+    "p_beauty_012": {
+      "products_sha256": "a75789137f3203f3bba45163c61f516dcd8ad4c6366300a198f8f19be112b016",
+      "chunks_sha256": "42d8fa1eec9c2d1ab288ff321c9d59d11dea1333dddf35fcfd3011ec81ed3d91"
+    },
+    "p_beauty_013": {
+      "products_sha256": "82ce1edcbf8c5ef9a2d3bdaf17dbb417921d957c31b00f7455877c631b10f07b",
+      "chunks_sha256": "fe98a7bd2f3af004d2364cca6eee8eea91d102e29879e3f2b1a2e1ccee2b8bcf"
+    },
+    "p_beauty_014": {
+      "products_sha256": "cad9e241839f7d72941346c897b878ca177fee9ce536b76cbabc855fb0e4f006",
+      "chunks_sha256": "023cd2dd6c937e640cf6fbcc2e1cafdde641a97174bcf59d1ed9cc083344ebfa"
+    },
+    "p_beauty_015": {
+      "products_sha256": "825f0a4e2d3e279262a480b6261694903e100bf4ce7c31110166a1e053f64c23",
+      "chunks_sha256": "b9bd424e7d6595f3d309fbdf5b4da1a27beada0ea765944cdcaa446cbfcdb43b"
+    },
+    "p_beauty_016": {
+      "products_sha256": "2257be7dd6289dbc2c2b77aaecbca3718e1df43aec687f707cc14022765abf9d",
+      "chunks_sha256": "52fbfa051086bb9be83406d5fb2de321a958c0dba6bb37018adbe1e9bdf9ff80"
+    },
+    "p_beauty_017": {
+      "products_sha256": "49b492bd5d7f7e7aa29061676ee1153abfdd38bbab3499c5d2ccd4033618c87c",
+      "chunks_sha256": "f0413ea94fd166c257de0a74a81b847f070c1e9323c27e4fe719ef5d84dc5d12"
+    },
+    "p_beauty_018": {
+      "products_sha256": "d6da2e11da65bf3d60327289f2855468f42d03c0b0b4a55760a62a0bc928d891",
+      "chunks_sha256": "1d91a3937fb6d534248dbbf5adff18a7ac1c82c52ec1c16e37f2fda2221601d5"
+    },
+    "p_beauty_019": {
+      "products_sha256": "fab6f1b877a4d4903d4632be45524bb605340de0852d15257becfbf4ec778324",
+      "chunks_sha256": "5a4d904130cad4796ca8fabe7d2727376069e4711c7c902a92f9edcc75f91601"
+    },
+    "p_beauty_020": {
+      "products_sha256": "c8292433d0413e22b64f58731626ba499ec64842081d2cd728b50cbdbee4bc80",
+      "chunks_sha256": "46f4b6df925dca478bb4781ae8561ae5eea1a7364a72ee81aa92aa2acfc5af4e"
+    },
+    "p_beauty_021": {
+      "products_sha256": "f9a113204bff74964d1ba5afd07c965cec9f99304f9e3c3017f263a0544fa259",
+      "chunks_sha256": "2fe9cdf9a0810690813078f94f024b20c7ded9f3f99e13f521cf9696d0595ac8"
+    },
+    "p_beauty_022": {
+      "products_sha256": "3fbf37a9e11dd1df3c555b8ac07ad70583e5738df138eb64b396b4a988e4793e",
+      "chunks_sha256": "30abe1ce8a67fa855da9cf2447cb8a656c3a8531a703902cd08987f414fc89dd"
+    },
+    "p_beauty_023": {
+      "products_sha256": "d88bbac1b78d1bf2f3c03241406d19a74f2b0eee2fd4865ad604c5590a51f7d0",
+      "chunks_sha256": "efa35b11f223b9c9a132f090ba7d701c90bf561db5fe4b828ea0d70beaea11c0"
+    },
+    "p_beauty_024": {
+      "products_sha256": "91a9895bf2b4df6a29fc2b66209a6ca0d312e418262cc43b2712c4921a15571a",
+      "chunks_sha256": "4c3f53be8047f007a8a6ae4adde683c7f8144008a4ce1173a31a5ae3ddffa1e8"
+    },
+    "p_beauty_025": {
+      "products_sha256": "31a85bb801e0602cc1d5351af0936c6f39da9f5cf0ffb6847c3ca8cce17b999b",
+      "chunks_sha256": "acb0510a9c675efbc0c508b12db99cd78582fa723838c2b630ed356fd7dbac22"
+    },
+    "p_digital_001": {
+      "products_sha256": "375fbbfa62703216d256c04726d3d27f514f1435fbbe738c14e6ea3209ec9349",
+      "chunks_sha256": "779b3279ed3fc14e0c9af86ea08cc908e866edce74784961fdbacf928bc813ad"
+    },
+    "p_digital_002": {
+      "products_sha256": "1c7fc46d22f417c99b382985e6ad1ae52ebd5a9c0f93a8ea72b0d77c9e82d3c5",
+      "chunks_sha256": "14d6cbe407e89e3286573c191906fcd16b453307b9d616fe2419272155b39937"
+    },
+    "p_digital_003": {
+      "products_sha256": "6e941019a32453f6fcc201caac78846eff671e322e608bdd0dee25ed921ccedf",
+      "chunks_sha256": "612bba89d4ab7afb7e45d7223d1c161c43197fe2f2be9de14e6855be9308c999"
+    },
+    "p_digital_004": {
+      "products_sha256": "eff50d00775a735aa9e401c4f403c82972c95b9f538edba1871033723cbde687",
+      "chunks_sha256": "f04f5eac364eec6d229ba4e9ede9bf5de2459161b1167a5d38b65e5287ecba28"
+    },
+    "p_digital_005": {
+      "products_sha256": "03cb430976da66dbde6b536fb580ac23baf0c7783480851f67f6c2e6fd7c2f6e",
+      "chunks_sha256": "0bb4f01eaff674463df6ebb8096fe05ed195b9715ce60645a3271619db138fe2"
+    },
+    "p_digital_006": {
+      "products_sha256": "609064231fba90f7f13cd36ea20bdf284f8bcfdbf1b5ef5316ffdabd987bc7ec",
+      "chunks_sha256": "bc65b15ad900cc85038ca9a5a80c3c785c540c205eeb01013ed40cb2c0747dd3"
+    },
+    "p_digital_007": {
+      "products_sha256": "6ddb32a21d2cba6f23d351d2e2f894d17db71271c196b776928103a22fefa366",
+      "chunks_sha256": "ca18c4c9e1fb3df174bc65aba5df908a12dce57923baa9184c0b7f6330fe6452"
+    },
+    "p_digital_008": {
+      "products_sha256": "a7d5fc8852080ebcf5552d74324ad1de61947092b441a26c1dbb5ec5d00137bc",
+      "chunks_sha256": "3bf165d7f89a2964bd821e8d0ce316172385c271178082f114547903c00dc854"
+    },
+    "p_digital_009": {
+      "products_sha256": "7162a1192fe61ebfb0a9a6e118e8d9e260b02f103639b301742a7492cf04b46e",
+      "chunks_sha256": "21da69936ef43f1ac5d64ea3115566b2b5e024f9b36c2d575dfddec198898625"
+    },
+    "p_digital_010": {
+      "products_sha256": "60eb7f913a7bec2cade26d4301a058542227370c3edbf71f8635768451040847",
+      "chunks_sha256": "ebdead6265b16c91750f335316a6e8c694fd09bed48aa493c6179006be741f0d"
+    },
+    "p_digital_011": {
+      "products_sha256": "30730da63b2895d06c691fdac087de0319a56a0e6bdf171bbb7099460e9d605e",
+      "chunks_sha256": "7c7e1a5865b3197d4869c36d386e1b8a51aaa6cbb6f464d0e3e74cf1eeba17ec"
+    },
+    "p_digital_012": {
+      "products_sha256": "2098abfc867683adcdafbc3902a43f2d7e4d3028c97a1bcb3ec8fb5f1db96154",
+      "chunks_sha256": "55b34f1c4baa2ca2c987877ccd59ca066dabbb4d1fedbdb5538f787d9ccd6078"
+    },
+    "p_digital_013": {
+      "products_sha256": "41d10803a155b1add8393317f58fe99805f46638c14afbc4c4eca87eaf4fe21d",
+      "chunks_sha256": "9629271e78cc204d9cdc0217b617ad23aa5ca166a03efaa03aa2f5cb6dd180a6"
+    },
+    "p_digital_014": {
+      "products_sha256": "fccc52fe5d1eba0a5da7cc9ea7eb62ccda4e4fdeaa7a3eb70b7d6ba89e1fed07",
+      "chunks_sha256": "895d753272c3a63a84473e58414918bfc8d0c029585230c81049de4f1918a0f1"
+    },
+    "p_digital_015": {
+      "products_sha256": "3eceebbaf792d042fbc3f506ae2c6306d624bfcea232d5730d9900e782ddcdc5",
+      "chunks_sha256": "d03320bac5ec9c861a4d0aaf5ffa543c0ce2e3b624a14165c47cde2c9eae20f3"
+    },
+    "p_digital_016": {
+      "products_sha256": "8fa83e915b6eccf7384ce539d0c03e20d5bd4b88220605aab1a43f454874605f",
+      "chunks_sha256": "ab5f30547648d4cca2061c6588a0257a6cea22c0639c70ed2ef3fd88bdbb1047"
+    },
+    "p_digital_017": {
+      "products_sha256": "aa6ed4bb0e3215535c6edcc74b96aff3c65bee948332ec2a01af854c47a02a1d",
+      "chunks_sha256": "4f5caddcd82b5b110adc3def809754c24fe15049fd439ba501f6ed9846f02b79"
+    },
+    "p_digital_018": {
+      "products_sha256": "4f0764e7a38d0eff265d87a833fa81b9244cc95983f4a605fc410f2ebd7fba82",
+      "chunks_sha256": "83a75b63c14961bb72049188bc242494e16f1ddc0d442e616f276286a1992606"
+    },
+    "p_digital_019": {
+      "products_sha256": "904c4cd1b6126e0e0b47cd55d6d9592b307c7138b918cb7cd6e694c8c63bf5b1",
+      "chunks_sha256": "af7610ce815dfa2941837f72e191f814dde51d26d03757ae03bd69c3487db96d"
+    },
+    "p_digital_020": {
+      "products_sha256": "49e3608b3c6668c398a5eb6adc007f0b692959e265da7c8f2e6f875230f7435d",
+      "chunks_sha256": "9295e785e439ab955c3b830b9683a4b6c7c7dda2ae9b0362371640ccd435545c"
+    },
+    "p_digital_021": {
+      "products_sha256": "f360a0b44067cdda384936b3fc6ab1d90be676695448c80c36532d3b289cd6c8",
+      "chunks_sha256": "751dc26b3a50cf7f8db19aac83d37410adcaea5ec414855f8feb06ae386d9e5f"
+    },
+    "p_digital_022": {
+      "products_sha256": "37068949444ac45eac2e24b09cf1d0e6436a1366c51165211c533a01cf4748e9",
+      "chunks_sha256": "36adc416d134ee66409c530dba95306ec62bcdbbe073350a8750f493d03aae02"
+    },
+    "p_digital_023": {
+      "products_sha256": "cc1371b7a5a4a039a9e53e2f9e8ab9bf909322d5007e08afae9a36f95a16ec20",
+      "chunks_sha256": "55b7a7e4d9b4e2143eb824c320099a34eec21c589c64a8b159271e3454447e45"
+    },
+    "p_digital_024": {
+      "products_sha256": "9cdc3af8a042fd59d245b9a1857a35e84419708319609126cdeaa8eb309a13cc",
+      "chunks_sha256": "8bc84cedc8ff8aa486363459c38828dc0c40f9ef33799dbed54b6b6dc49a65b3"
+    },
+    "p_digital_025": {
+      "products_sha256": "524935d1e0392f20e34c2cf0e1d5bfdb8e4f906ccd8378b585575721ea975cbe",
+      "chunks_sha256": "34c170e34feaad180556bf563c58607195268eb1de3ed5a71fd1dc384707499d"
+    },
+    "p_clothes_001": {
+      "products_sha256": "9872443b99139af3661828733ddda41465f0e0840d35d111b04cd02a47e78644",
+      "chunks_sha256": "fb87e923a6baba4c78f288698bc233a20603337e42a8cb64c58b6941d60d6c4d"
+    },
+    "p_clothes_002": {
+      "products_sha256": "e82ff934f9fb39570f4335d47f939c05258947e173d8bb4a2a0b906499131503",
+      "chunks_sha256": "1593ef4c230eb9ecbc33e8c968adad01154596c699cb1c69a189788909ab7002"
+    },
+    "p_clothes_003": {
+      "products_sha256": "94cdfb310f1131f6d8a8871aafdf6466ce2f0a2ad95077747e5ecea6bac0958f",
+      "chunks_sha256": "a3fe21a8e6b7e5efaf9afb5a9b02ed877276dcdeebbcef0c2c435d7d883f09f9"
+    },
+    "p_clothes_004": {
+      "products_sha256": "8df0d2292c8c21b12c87456ba2928e06f54bea4cd47d2278d966ec73c409ec8d",
+      "chunks_sha256": "70941d031e555af40a9d3b51331b3eb53ba2087fc72076a58013d058860fd2b2"
+    },
+    "p_clothes_005": {
+      "products_sha256": "4e4b512fd088bd44528b0458773a1626f4446cf292edcbaf05fc168a1a9e31d5",
+      "chunks_sha256": "9964ce27f0155a48cd39d093c3260977ee54d1efce3bb3fe3c8ef8002305c27f"
+    },
+    "p_clothes_006": {
+      "products_sha256": "19d3e1cf2842f30e69f9c2f15f1220e1ea757924e8cd3e2c1801de17be737c09",
+      "chunks_sha256": "dc23d02f5bc01a3dc18a758c2b33391ecf863ba7c31dc4fc4d3514a4de69c5ef"
+    },
+    "p_clothes_007": {
+      "products_sha256": "26c31711bb11a5abfb91fb8a90f4655d96be2118f1edcfd6c300c178cafe50c4",
+      "chunks_sha256": "6335ee07882f115e9b98aa0150ea58fa3cef47e6e8120f9d9a00d87bcf6f5384"
+    },
+    "p_clothes_008": {
+      "products_sha256": "3df49d31e5b97d74c86f5f82e328aeb8b87cc9cd7d7bf704f7f3dde8850be8be",
+      "chunks_sha256": "7367f5dccbbb9757bdbec947d0d3e3c26afa0935e5b753df3a3f241cce4c58cf"
+    },
+    "p_clothes_009": {
+      "products_sha256": "193a4973c285fcbcb6da34c95c52d3df151f09665011604272af380648ae6a98",
+      "chunks_sha256": "4b58572d375e5a8991928e3b3f3f32cfefd388cf20aeba67bf03c65962e05d8e"
+    },
+    "p_clothes_010": {
+      "products_sha256": "fc85d61e256e48236d17d09e36b2f596d4b717520703af6e49c7c3edadf3226b",
+      "chunks_sha256": "54f0f1c62905d0cf1d6c20bd6830f83905dbbc6913cdbb0aa2be308c91ecd331"
+    },
+    "p_clothes_011": {
+      "products_sha256": "ec21ec1f77e6d7023543581104382ee8df2732244333c9e44612da577f75aafc",
+      "chunks_sha256": "99d43ae32911ab58e72c48b3cf0ce1e1accdc36be6fea4c01e09f212ff26d54e"
+    },
+    "p_clothes_012": {
+      "products_sha256": "26444a0d37e6fcd3f74cc02c582a23d3e92c66e264039a426afaab0f0df53a54",
+      "chunks_sha256": "0b50c6aa5b40fb94f66f98331e7cc7530db8307fb77b7dbf13d6562fda63e89d"
+    },
+    "p_clothes_013": {
+      "products_sha256": "bc56bf3eb4d5dd1e5bdfd9763a65dc7a1224a0dc0f5797f53f616781a2472070",
+      "chunks_sha256": "120ad58e39aa78493eabd3be072343e76a5a66d216f9e202c798d04574b1c178"
+    },
+    "p_clothes_014": {
+      "products_sha256": "022ea3be43bdf96e4528a1bce50db4fb29c6f4b68580515a20186c61da889d58",
+      "chunks_sha256": "90d03eaa4cb33b78fef893672e9a9d0309e37f2f2d3c2d727f05736fc6411ddf"
+    },
+    "p_clothes_015": {
+      "products_sha256": "0e5a2920caaa0368047ec70aec592247eead292e2f4d0aa3c711b2fe586026a3",
+      "chunks_sha256": "0848401c4b3c4dfa61cd06efec17b6fd87043347bfbc3cd11303312f0b28062a"
+    },
+    "p_clothes_016": {
+      "products_sha256": "4d6a32f8a898ed0d6b3d3af653570524788d9c89c236fbcc33e98034621e7d63",
+      "chunks_sha256": "8497f5768ec9d9f19a8a535a5cc617723d76952d62bf7a12cd3fbf554021dc88"
+    },
+    "p_clothes_017": {
+      "products_sha256": "091b5f7849c94fd6a43298be9d657c7660149c3af59b60bd3f23eb1832d7a5e0",
+      "chunks_sha256": "9aec5b4eaa083f488bb8c594395731003baefbf894394fa44c702ad7d79d3c52"
+    },
+    "p_clothes_018": {
+      "products_sha256": "875c20f8c022680f945ba53ca7d7987f6855540f580ebd3ff3d5cfe4530e43fb",
+      "chunks_sha256": "37096519bc284f25645c7072cbfd7fff6a1fc4ac4b3ad831c933b3d71c9a1ecf"
+    },
+    "p_clothes_019": {
+      "products_sha256": "fa14b688eeb1a9d811df313a861eadf4600cc9ff6ed7440317ef6209676ce27a",
+      "chunks_sha256": "233b93ed3361951634d9ea6b6fd74c2867ce9eb6e396b7b5fe5a82927c862211"
+    },
+    "p_clothes_020": {
+      "products_sha256": "5f27db87b200b6f3e32b785a64f40e952e980b8c4961d6f88edd8d9ea2298ce5",
+      "chunks_sha256": "6c8e3f7560b5682f7c20e258721b6542094b782d2725114c8fb203608397c2cd"
+    },
+    "p_clothes_021": {
+      "products_sha256": "b2b0789a1f75ecdf56926884636ceae99658eb25ef39d50791c32601d7e4ca08",
+      "chunks_sha256": "c2301636eeea6ab0611979f62d50c2c2c4b84e8b0532b40566a40ed5bfaff103"
+    },
+    "p_clothes_022": {
+      "products_sha256": "3c9ce36fc974f63fec7e44436eb3132adbfce7afc59df1572082407bf09cbeb1",
+      "chunks_sha256": "c42e6b02ad76acec2a388b3b918df77674e01ce1b3284c01646c7b4d7d1dd0eb"
+    },
+    "p_clothes_023": {
+      "products_sha256": "f27f3ba13c7a49aa6c026d32e043b683c8fcfbe3329178545df3134703d00840",
+      "chunks_sha256": "53dcb4a2613e9cb6c7f2738e99e4a475170fad4f723adfaa2dbd9bec59591af8"
+    },
+    "p_clothes_024": {
+      "products_sha256": "f53fe8c30d5d52278dfd98124f8cfa628e557e7f23797696c411b9e0a5cb4a27",
+      "chunks_sha256": "2a4081c77b0ba390a43c3da239eddac240eb5a2795ddee933555caa1a130baba"
+    },
+    "p_clothes_025": {
+      "products_sha256": "0a02c11c081c60df9556f7ccdcb6d8d3c44fa76498b9ed5555420b6c6829d92d",
+      "chunks_sha256": "58a76727886126871ee9052ab1b724b346168455ee6ee1418cc096328b7f3158"
+    },
+    "p_food_001": {
+      "products_sha256": "5cb381dc4ee902161ed1e07b041aa4e732f03bb4d3f5bf07b22c7ad397de55ef",
+      "chunks_sha256": "69ae166522fa576131f54d43761f2a1e838a59558ff9d65b9621e37ac86394ed"
+    },
+    "p_food_002": {
+      "products_sha256": "08362f1428b779953eb56213fd56a2192ffb66d5f26fdf19cb66792073804875",
+      "chunks_sha256": "7e58e4cc5c1c6f500296d927c463b1f8ddd030f2de9d79a5f1ac8b2432262a39"
+    },
+    "p_food_003": {
+      "products_sha256": "85eee3e142fbc58ffca42ad1216b5103000892b0da0fc0275f254d512e81efa3",
+      "chunks_sha256": "f628cfac70865d84022434c218ec61f86b04d73f98ad1fcf4878a1b65b92443a"
+    },
+    "p_food_004": {
+      "products_sha256": "137aa2247236bb500863838c08301c12b78e949d87320e269c08c7a00d856c7b",
+      "chunks_sha256": "8a16ba302ffcc16814032d0460b9d55871694ddd24cec108811d9a73791eba46"
+    },
+    "p_food_005": {
+      "products_sha256": "70afb871b996b3a6e012af120360e83f2338edddf049884cc6efd64288f0b963",
+      "chunks_sha256": "e11f8240f96628a41ba07fc0ae84ebf42676557bc7518a114a1531c272aad1b8"
+    },
+    "p_food_006": {
+      "products_sha256": "5b03bbd2db8411ab1d102d88804fff2b40833c01879cb2dd2121ad79ea009540",
+      "chunks_sha256": "9a902f39d9f1f785db5caf9ff70e0e3ee8704b05aa44e0638e995fc754878084"
+    },
+    "p_food_007": {
+      "products_sha256": "0dde8160b58cac16cfa9603fb601c14e42afe7ba1d60104fbc20355605cc9ba1",
+      "chunks_sha256": "75b7513f26d2970acf050ae21e43a49969cc82fd49e45d36efec54bb48c236a6"
+    },
+    "p_food_008": {
+      "products_sha256": "b8e8d97cab8dc3081460041e8b618569c37ea4ebe9234ee3f6ec51580159aeec",
+      "chunks_sha256": "fc852f65ada6596f2f2294266c33c7b9eda7c7b2372716349dc738a691b1b0f8"
+    },
+    "p_food_009": {
+      "products_sha256": "da168fae4d94a35ef7528663576c607216e732d0651af8d3f0dc7fd61df3a8d9",
+      "chunks_sha256": "ecd7877d982ce62c1b1d04791ed85d3ce8eac3ec7b9dc27ca02bc511deb95bce"
+    },
+    "p_food_010": {
+      "products_sha256": "3a41a4f6a0884b064574282941fffa2a23a91c583cc9636a068b0926c0e235af",
+      "chunks_sha256": "ea98ce3358831f50e0e896f30affdcf08775b71c26a54e3b12151dd6e0517186"
+    },
+    "p_food_011": {
+      "products_sha256": "220679f27092d2e841c0811c2e259368695ff6f34416689a0d50ad50dd17c25f",
+      "chunks_sha256": "a3d90a7677bd22ffd9a28a8afe2eba7d3119b3a859fedc83592a568cf6513711"
+    },
+    "p_food_012": {
+      "products_sha256": "48ca1cf437cebeacf70c0f76957aab7bd9c0a75c7a85f077a3026f579c379ca5",
+      "chunks_sha256": "eaf15ddf380db7aabae8e6781454677544511f7f0d853c0fcff629615d36d742"
+    },
+    "p_food_013": {
+      "products_sha256": "0de5d33f37debb495c01c91af483547974d2533c64b282719c4d9e71b275f410",
+      "chunks_sha256": "01931c1a532706fbc46f24269520381bb603216870140798fb31c676e8bbc039"
+    },
+    "p_food_014": {
+      "products_sha256": "e69b6640f8b5d5eca0b0d7915ad2504f7e54dc83d458b3e9bfd9c6f8488fbd1f",
+      "chunks_sha256": "97cc144a0a31ceb391b15fcabaaac4b574af0c48060495e5e698ab4eacf13c14"
+    },
+    "p_food_015": {
+      "products_sha256": "e6d50b36717782d267faa2375b8b456d139ed4ea76cce0f319f631360ec48c0b",
+      "chunks_sha256": "ff7079399a22b6720e0069ddd04429e016dc244295f9c91a8ed1e0fb0484b30f"
+    },
+    "p_food_016": {
+      "products_sha256": "d706305b37d7c06bfd6ddacf592199770a30076511158217b0bcff354f116313",
+      "chunks_sha256": "a04f00b8316ce354a8822296f18c4017184d5df5250d7288d4531fde906eacab"
+    },
+    "p_food_017": {
+      "products_sha256": "37e0ec6f8b0f1e33850b15b97a4ad54b6c64b02e903bd28983856c80cd076093",
+      "chunks_sha256": "13b9ebe5b6a5a9f65b709b4180c9888d7fc34692e0f362822765aff34dd12765"
+    },
+    "p_food_018": {
+      "products_sha256": "57821ebc83af628591b34bb1e7e34b079e466db0eb65d2612e1fb7f3ef059f33",
+      "chunks_sha256": "7c28843fe99679bff962593f8c9e68dd33268b982d53bc943b309ce813632242"
+    },
+    "p_food_019": {
+      "products_sha256": "e18fe3f2e8dffe6d96ca1f405912feb1527f27b16b299d8a16f3d25cc0b9e18d",
+      "chunks_sha256": "8ea65d11fb0a3f05c9d5ba1573d38e4d591bf06a2199f5b92282f54420e49682"
+    },
+    "p_food_020": {
+      "products_sha256": "273eab63182a51e2fa9a75ae11d72afc213d20d08a945294f8d4544c135a2b05",
+      "chunks_sha256": "74c8a9328589d508b1a7ce97e09669cc0bcb0c93a8006efc9f70c71493a9f106"
+    },
+    "p_food_021": {
+      "products_sha256": "332e7b0bcd9724ce09033f58517b42ec559d419f5389a1ee61a98685c394f719",
+      "chunks_sha256": "a4b259c146197e514d4535b86ed1c66ff7e720a8fe7acfecdd10f605602824fe"
+    },
+    "p_food_022": {
+      "products_sha256": "2b8cbc81f561cb1cdfca53150f3ebac2f32afaac683a78080933cca1dc234d43",
+      "chunks_sha256": "c2a383ec6ef4f25195a7c02efbf4864af49876393af3803bd786451667d27c3b"
+    },
+    "p_food_023": {
+      "products_sha256": "6f03cd164252f046508bbb430ac5e2dcd4d15dc71d5271e952d513116b3fcceb",
+      "chunks_sha256": "c357a43e9a23a34249186426c4e41c0b07d309ff3cdc427d3cd2d4334e82a8eb"
+    },
+    "p_food_024": {
+      "products_sha256": "5c79ff3b6170e5bdd4cfdde141581072a5571268a71cba2cf8271584ba86c2a2",
+      "chunks_sha256": "64375e390ee2ab9882fe4eccc651e7fd807df7f0d5a8da0c97311b8277906d51"
+    },
+    "p_food_025": {
+      "products_sha256": "18f5b6bcc358170e04956adeacf0e7c586899c22326961b44108ccff79cf1f92",
+      "chunks_sha256": "bce548020edaecfbf57fec909791a85cbfefe29a5af6bff61f6effba896cd54e"
+    }
+  },
+  "sample_product": {
+    "id": "p_example",
+    "name": "示例精华30ml",
+    "brand": "示例品牌",
+    "category": "美妆护肤",
+    "sub_category": "精华",
+    "price_min": 720.0,
+    "price_max": 980.0,
+    "image_path": "example.jpg",
+    "search_text": "旧检索文本，包括身份和商品介绍",
+    "description": "用于LLM的独立商品介绍",
+    "skus": [
+      {
+        "sku_id": "sku_30",
+        "properties": {
+          "容量": "30ml",
+          "版本": "经典装"
+        },
+        "price": 720.0
+      },
+      {
+        "sku_id": "sku_50",
+        "properties": {
+          "容量": "50ml",
+          "版本": "加大装"
+        },
+        "price": 980.0
+      }
+    ]
+  },
+  "sample_chunks": [
+    {
+      "product_id": "p_example",
+      "type": "faq",
+      "content": "问答原文"
+    }
+  ],
+  "legacy_context": {
+    "normal": "商品1（ID: p_example）：示例精华30ml\n  品牌：示例品牌  类目：美妆护肤/精华\n  价格：¥720.0-980.0\n  图片：/static/example.jpg\n  简介：旧检索文本，包括身份和商品介绍\n\n\n【相关问答和用户评价】\n\n- [FAQ] 问答原文",
+    "scenario": "【场景搭配：旅行】\n\n\n== 护肤 ==\n\n商品1（ID: p_example）：示例精华30ml\n  品牌：示例品牌  类目：美妆护肤/精华\n  价格：¥720.0-980.0\n  图片：/static/example.jpg\n  简介：旧检索文本，包括身份和商品介绍\n\n\n【相关问答和用户评价】\n\n- [FAQ] 问答原文"
+  },
+  "legacy_followup_messages": [
+    {
+      "role": "system",
+      "content": "system prompt\n\n【特殊指令】用户在你上一轮推荐的商品基础上追加了条件或要求你做选择。请直接基于你之前推荐过的商品信息回答，不需要新的检索结果。结尾不要承诺提供更多细节、实测、评价等——你没有额外数据可以补充。"
+    },
+    {
+      "role": "assistant",
+      "content": "之前推荐 <!--PRODUCT: p_example-->"
+    },
+    {
+      "role": "user",
+      "content": "50ml多少钱？"
+    }
+  ]
+}

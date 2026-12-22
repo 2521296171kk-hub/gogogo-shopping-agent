@@ -1,0 +1,117 @@
+{
+  "q001": {
+    "p_beauty_001_faq_2": 1
+  },
+  "q002": {
+    "p_beauty_002_faq_0": 1
+  },
+  "q003": {
+    "p_beauty_003_faq_4": 1
+  },
+  "q004": {
+    "p_beauty_007_faq_2": 1,
+    "p_beauty_012_faq_2": 1
+  },
+  "q005": {
+    "p_beauty_001_review_0": 1,
+    "p_beauty_001_review_4": 1
+  },
+  "q006": {
+    "p_beauty_002_review_0": 1,
+    "p_beauty_002_review_2": 1,
+    "p_beauty_002_review_3": 1,
+    "p_beauty_002_review_4": 1,
+    "p_beauty_002_review_5": 1
+  },
+  "q007": {
+    "p_beauty_003_review_1": 1,
+    "p_beauty_003_review_2": 1,
+    "p_beauty_003_review_5": 1
+  },
+  "q008": {
+    "p_beauty_004_review_0": 1,
+    "p_beauty_004_review_1": 1,
+    "p_beauty_004_review_2": 1
+  },
+  "q009": {
+    "p_digital_001_faq_1": 1,
+    "p_digital_003_faq_2": 1
+  },
+  "q010": {
+    "p_digital_006_faq_2": 1,
+    "p_digital_012_faq_1": 1
+  },
+  "q011": {
+    "p_digital_013_faq_1": 1,
+    "p_digital_024_faq_0": 1
+  },
+  "q012": {
+    "p_digital_018_faq_2": 1
+  },
+  "q013": {
+    "p_digital_001_review_2": 1,
+    "p_digital_003_review_3": 1
+  },
+  "q014": {
+    "p_digital_006_review_2": 1,
+    "p_digital_012_review_2": 1
+  },
+  "q015": {
+    "p_digital_013_review_4": 1,
+    "p_digital_024_review_0": 1
+  },
+  "q016": {
+    "p_digital_007_review_2": 1
+  },
+  "q017": {
+    "p_clothes_007_faq_2": 1
+  },
+  "q018": {
+    "p_clothes_008_review_0": 1,
+    "p_clothes_008_review_3": 1
+  },
+  "q019": {
+    "p_clothes_007_faq_1": 1,
+    "p_clothes_009_faq_2": 1
+  },
+  "q020": {
+    "p_clothes_014_faq_0": 1
+  },
+  "q021": {
+    "p_clothes_014_review_2": 1,
+    "p_clothes_014_review_3": 1
+  },
+  "q022": {
+    "p_clothes_020_faq_0": 1,
+    "p_clothes_020_faq_5": 1
+  },
+  "q023": {
+    "p_clothes_021_review_0": 1,
+    "p_clothes_021_review_2": 1
+  },
+  "q024": {
+    "p_food_003_faq_0": 1,
+    "p_food_014_faq_0": 1
+  },
+  "q025": {
+    "p_food_001_faq_0": 1
+  },
+  "q026": {
+    "p_food_021_faq_2": 1
+  },
+  "q027": {
+    "p_food_009_review_1": 1
+  },
+  "q028": {
+    "p_food_013_review_2": 1
+  },
+  "q029": {
+    "p_food_007_review_0": 1,
+    "p_food_007_review_1": 1
+  },
+  "q030": {
+    "p_food_003_review_1": 1,
+    "p_food_003_review_2": 1,
+    "p_food_014_review_0": 1
+  }
+}
